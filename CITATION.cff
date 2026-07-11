@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the accompanying manuscript."
+title: "FGACDE: Fitness-Gap Adaptive Crossover Differential Evolution"
+type: software
+authors:
+  - family-names: "Anonymous"
+    given-names: "Authors"
+version: 0.1.0-review
+date-released: 2026-07-10
